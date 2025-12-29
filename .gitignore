@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ml_env/
+
+# Large data / caches
+*.npy
+*.pkl
+*.pt
+*.pth
+*.npz
+*.tsv
+*.fasta
+*.zip
+*.dmnd
+
+# Specific known big files (belt and suspenders)
+matches.tsv
+submission_withtaxonomy.tsv
+submission_ensemble.tsv
+clusterRes_all_seqs.fasta
+train_data.dmnd
+Train/train_sequences.fasta
+Test/testsuperset.fasta
+cafa-6-protein-function-prediction.zip
+
+# Kaggle keys
+.kaggle/
+
+# MacOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Generated files
+submission.tsv
